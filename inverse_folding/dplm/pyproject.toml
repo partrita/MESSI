@@ -22,10 +22,10 @@ dependencies = [
     "pytest",
     "sh",
     "pudb",
-    "biopython==1.88.0",
+    "biopython==1.89",
     "biotite",
     "datasets==5.2.0",
-    "deepspeed==0.20.2",
+    "deepspeed==0.20.3",
     "dm-tree",
     "e3nn",
     "einops",
@@ -43,7 +43,7 @@ dependencies = [
     "seaborn",
     "sympy",
     "tmtools",
-    "transformers==5.27.0",
+    "transformers==5.27.1",
     "MDAnalysis",
 ]
 
