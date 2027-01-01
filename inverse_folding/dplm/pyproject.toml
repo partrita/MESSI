@@ -25,7 +25,7 @@ dependencies = [
     "biopython==1.89",
     "biotite",
     "datasets==5.2.0",
-    "deepspeed==0.20.3",
+    "deepspeed==0.20.4",
     "dm-tree",
     "e3nn",
     "einops",
